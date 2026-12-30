@@ -12,21 +12,19 @@ Accanto a questo, quando è utile, uso strumenti **cognitivo-comportamentali**: 
 
 ## Percorso formativo
 
-- **Laurea Triennale in Scienze e Tecniche Psicologiche**, Università Kore di Enna, 110 e lode (2019)
-- **Laurea Magistrale in Psicologia per il Benessere, l'Empowerment, la Riabilitazione e la Tecnologia Positiva**, Università Cattolica del Sacro Cuore, Milano, 110/110 (2021)
-- **Scuola quadriennale di specializzazione in psicoterapia**, CBT.Academy, Milano: **in corso** (dal 2024)
-- **Master quadriennale in Consulenza Sessuale e Sessuologia Clinica**, Centro Clinico Crocetta, Torino: **in corso** (dal 2025)
-
-La formazione in corso non modifica il mio titolo attuale: sono psicologa e consulente sessuale.
+- **Scuola di Specializzazione in Psicoterapia Cognitivo-Comportamentale**, CBT.Academy, Milano – in corso dal 2024.
+- **Master quadriennale in Consulenza Sessuale e Sessuologia Clinica**, Centro Clinico Crocetta, Torino – in corso dal 2025.
+- **Laurea Magistrale in Psicologia per il Benessere, l'Empowerment, la Riabilitazione e la Tecnologia Positiva**, Università Cattolica del Sacro Cuore, Milano – 110/110 (2021).
+- **Laurea Triennale in Scienze e Tecniche Psicologiche**, Università Kore di Enna – 110 e lode (2019).
 
 ## Esperienze
 
-- **Libera professione** a Milano dal gennaio 2025: sostegno psicologico a giovani e adulti su ansia, stress, relazioni, autostima e difficoltà emotive.
-- **Tirocinio al CPS di San Donato Milanese** (ASST Melegnano e Martesana, dal 2026): lavoro in équipe multidisciplinare nei servizi di salute mentale.
-- **Consultorio AIED Milano** (2024–2025): sostegno psicologico a persone di ogni età e interventi nelle scuole su affettività, sessualità, immagine corporea e prevenzione dei disturbi alimentari.
-- **Educatrice presso CAF Onlus** (2022–2023): lavoro con minori.
-- **Tirocinio presso la Scuola Mara Selvini Palazzoli** e il **C.I.P.M.**: attenzione ai modelli relazionali.
-- **Orientamento professionale presso Randstad**: consulenza di carriera.
+- **CPS San Donato Milanese – ASST Melegnano e Martesana** (dal 2026): esperienza clinica e formativa all'interno del servizio pubblico di salute mentale, in collaborazione con un'équipe multidisciplinare.
+- **Attività libero-professionale – Milano e online** (dal 2024): attività di sostegno psicologico e consulenza rivolta ad adolescenti, giovani, adulti e coppie.
+- **Consultorio AIED – Milano** (2024–2025): sostegno psicologico e interventi di prevenzione nelle scuole su affettività, sessualità, immagine corporea e prevenzione dei disturbi alimentari.
+- **CAF Onlus – Milano** (2022–2023): esperienza nell'ambito educativo e nel lavoro con minori.
+- **Scuola Mara Selvini Palazzoli e C.I.P.M.** (2021-2022): approfondimento delle dinamiche relazionali e dei modelli familiari.
+- **Orientamento professionale – Randstad**: attività di consulenza e accompagnamento nei percorsi di orientamento e reinserimento lavorativo.
 
 ## Iscrizione all'Albo
 
